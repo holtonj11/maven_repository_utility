@@ -61,6 +61,11 @@ from .local_repository import (
     LocalLibrary
 )
 
+from .library_downloader import (
+    LibraryDownloader,
+    LibraryCoordinate
+)
+
 __version__ = "1.0.0"
 __author__ = "Maven Repository Scraper Team"
 
@@ -106,5 +111,9 @@ __all__ = [
     
     # Local Repository
     'LocalRepositoryManager',
-    'LocalLibrary'
+    'LocalLibrary',
+    
+    # Library Downloader
+    'LibraryDownloader',
+    'LibraryCoordinate'
 ]
